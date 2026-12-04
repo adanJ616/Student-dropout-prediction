@@ -1,0 +1,131 @@
+=== Enrolment-time features only | Baseline (majority) ===
+              precision    recall  f1-score   support
+
+     Dropout       0.00      0.00      0.00       284
+    Enrolled       0.00      0.00      0.00       159
+    Graduate       0.50      1.00      0.67       442
+
+    accuracy                           0.50       885
+   macro avg       0.17      0.33      0.22       885
+weighted avg       0.25      0.50      0.33       885
+
+=== Enrolment-time features only | Logistic Regression ===
+              precision    recall  f1-score   support
+
+     Dropout       0.70      0.57      0.63       284
+    Enrolled       0.31      0.55      0.40       159
+    Graduate       0.72      0.60      0.65       442
+
+    accuracy                           0.58       885
+   macro avg       0.58      0.58      0.56       885
+weighted avg       0.64      0.58      0.60       885
+
+=== Enrolment-time features only | Random Forest ===
+              precision    recall  f1-score   support
+
+     Dropout       0.62      0.64      0.63       284
+    Enrolled       0.32      0.38      0.35       159
+    Graduate       0.72      0.66      0.69       442
+
+    accuracy                           0.60       885
+   macro avg       0.55      0.56      0.56       885
+weighted avg       0.62      0.60      0.61       885
+
+=== Enrolment-time features only | Gradient Boosting ===
+              precision    recall  f1-score   support
+
+     Dropout       0.68      0.56      0.62       284
+    Enrolled       0.31      0.52      0.39       159
+    Graduate       0.73      0.63      0.68       442
+
+    accuracy                           0.59       885
+   macro avg       0.57      0.57      0.56       885
+weighted avg       0.64      0.59      0.61       885
+
+=== Full (adds semester 1 + 2 results) | Baseline (majority) ===
+              precision    recall  f1-score   support
+
+     Dropout       0.00      0.00      0.00       284
+    Enrolled       0.00      0.00      0.00       159
+    Graduate       0.50      1.00      0.67       442
+
+    accuracy                           0.50       885
+   macro avg       0.17      0.33      0.22       885
+weighted avg       0.25      0.50      0.33       885
+
+=== Full (adds semester 1 + 2 results) | Logistic Regression ===
+              precision    recall  f1-score   support
+
+     Dropout       0.83      0.68      0.75       284
+    Enrolled       0.43      0.67      0.52       159
+    Graduate       0.87      0.79      0.83       442
+
+    accuracy                           0.74       885
+   macro avg       0.71      0.71      0.70       885
+weighted avg       0.78      0.74      0.75       885
+
+=== Full (adds semester 1 + 2 results) | Random Forest ===
+              precision    recall  f1-score   support
+
+     Dropout       0.82      0.70      0.75       284
+    Enrolled       0.48      0.56      0.52       159
+    Graduate       0.83      0.86      0.85       442
+
+    accuracy                           0.76       885
+   macro avg       0.71      0.71      0.71       885
+weighted avg       0.77      0.76      0.76       885
+
+=== Full (adds semester 1 + 2 results) | Gradient Boosting ===
+              precision    recall  f1-score   support
+
+     Dropout       0.81      0.68      0.74       284
+    Enrolled       0.41      0.59      0.48       159
+    Graduate       0.85      0.80      0.83       442
+
+    accuracy                           0.73       885
+   macro avg       0.69      0.69      0.68       885
+weighted avg       0.76      0.73      0.74       885
+
+=== Full + engineered features | Baseline (majority) ===
+              precision    recall  f1-score   support
+
+     Dropout       0.00      0.00      0.00       284
+    Enrolled       0.00      0.00      0.00       159
+    Graduate       0.50      1.00      0.67       442
+
+    accuracy                           0.50       885
+   macro avg       0.17      0.33      0.22       885
+weighted avg       0.25      0.50      0.33       885
+
+=== Full + engineered features | Logistic Regression ===
+              precision    recall  f1-score   support
+
+     Dropout       0.81      0.69      0.75       284
+    Enrolled       0.41      0.62      0.49       159
+    Graduate       0.86      0.79      0.82       442
+
+    accuracy                           0.73       885
+   macro avg       0.69      0.70      0.69       885
+weighted avg       0.76      0.73      0.74       885
+
+=== Full + engineered features | Random Forest ===
+              precision    recall  f1-score   support
+
+     Dropout       0.84      0.72      0.77       284
+    Enrolled       0.48      0.60      0.53       159
+    Graduate       0.86      0.86      0.86       442
+
+    accuracy                           0.77       885
+   macro avg       0.72      0.72      0.72       885
+weighted avg       0.78      0.77      0.77       885
+
+=== Full + engineered features | Gradient Boosting ===
+              precision    recall  f1-score   support
+
+     Dropout       0.80      0.69      0.74       284
+    Enrolled       0.41      0.58      0.48       159
+    Graduate       0.85      0.79      0.82       442
+
+    accuracy                           0.72       885
+   macro avg       0.69      0.69      0.68       885
+weighted avg       0.75      0.72      0.73       885

@@ -1,0 +1,37 @@
+check,count,share_of_rows,note
+missing values (all cells),0,0.0,
+duplicate rows,0,0.0,
+constant columns,0,0.0,
+1st sem: approved > enrolled,0,0.0,passed more units than enrolled in (could be credited units)
+1st sem: approved > 0 but 0 evaluations,0,0.0,passed units without any recorded evaluation
+1st sem: grade > 0 but 0 approved,0,0.0,
+1st sem: enrolled in 0 units,148,0.0418,no academic record for the semester (often students who left immediately)
+1st sem: grade outside 0-20,0,0.0,
+2nd sem: approved > enrolled,0,0.0,passed more units than enrolled in (could be credited units)
+2nd sem: approved > 0 but 0 evaluations,0,0.0,passed units without any recorded evaluation
+2nd sem: grade > 0 but 0 approved,0,0.0,
+2nd sem: enrolled in 0 units,148,0.0418,no academic record for the semester (often students who left immediately)
+2nd sem: grade outside 0-20,0,0.0,
+enrolled in 0 units in BOTH semesters,148,0.0418,
+admission grade outside 0-200,0,0.0,
+previous qualification grade outside 0-200,0,0.0,
+age at enrolment > 50,35,0.0099,rare but plausible mature students
+IQR outliers: application_order,431,0.1218,"outside 1.5 x IQR; kept (real values, not errors)"
+IQR outliers: previous_qualification_grade,135,0.0381,"outside 1.5 x IQR; kept (real values, not errors)"
+IQR outliers: admission_grade,68,0.0192,"outside 1.5 x IQR; kept (real values, not errors)"
+IQR outliers: age_at_enrollment,358,0.1012,"outside 1.5 x IQR; kept (real values, not errors)"
+IQR outliers: curricular_units_1st_sem_credited,0,0.0,
+IQR outliers: curricular_units_1st_sem_enrolled,342,0.0966,"outside 1.5 x IQR; kept (real values, not errors)"
+IQR outliers: curricular_units_1st_sem_evaluations,131,0.037,"outside 1.5 x IQR; kept (real values, not errors)"
+IQR outliers: curricular_units_1st_sem_approved,141,0.0398,"outside 1.5 x IQR; kept (real values, not errors)"
+IQR outliers: curricular_units_1st_sem_grade,592,0.1673,"outside 1.5 x IQR; kept (real values, not errors)"
+IQR outliers: curricular_units_1st_sem_without_evaluations,0,0.0,
+IQR outliers: curricular_units_2nd_sem_credited,0,0.0,
+IQR outliers: curricular_units_2nd_sem_enrolled,300,0.0848,"outside 1.5 x IQR; kept (real values, not errors)"
+IQR outliers: curricular_units_2nd_sem_evaluations,92,0.026,"outside 1.5 x IQR; kept (real values, not errors)"
+IQR outliers: curricular_units_2nd_sem_approved,35,0.0099,"outside 1.5 x IQR; kept (real values, not errors)"
+IQR outliers: curricular_units_2nd_sem_grade,711,0.2009,"outside 1.5 x IQR; kept (real values, not errors)"
+IQR outliers: curricular_units_2nd_sem_without_evaluations,0,0.0,
+IQR outliers: unemployment_rate,0,0.0,
+IQR outliers: inflation_rate,0,0.0,
+IQR outliers: gdp,0,0.0,

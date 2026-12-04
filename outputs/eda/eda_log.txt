@@ -1,0 +1,131 @@
+EDA on 3539 training rows (test rows are never touched)
+
+DATA DICTIONARY
+                                       column                         kind  n_unique   min        max
+                              marital_status   categorical (nominal code)         6     1          6
+                            application_mode   categorical (nominal code)        18     1         57
+                           application_order                      ordinal         8     0          9
+                                      course   categorical (nominal code)        17    33       9991
+                  daytime_evening_attendance                       binary         2     0          1
+                      previous_qualification   categorical (nominal code)        17     1         43
+                previous_qualification_grade       numerical (continuous)        99  95.0      190.0
+                                 nacionality   categorical (nominal code)        19     1        108
+                      mother_s_qualification   categorical (nominal code)        28     1         44
+                      father_s_qualification   categorical (nominal code)        32     1         44
+                         mother_s_occupation   categorical (nominal code)        31     0        194
+                         father_s_occupation   categorical (nominal code)        41     0        195
+                             admission_grade       numerical (continuous)       591  95.0      190.0
+                                   displaced                       binary         2     0          1
+                   educational_special_needs                       binary         2     0          1
+                                      debtor                       binary         2     0          1
+                     tuition_fees_up_to_date                       binary         2     0          1
+                                      gender                       binary         2     0          1
+                          scholarship_holder                       binary         2     0          1
+                           age_at_enrollment numerical (count / discrete)        46    17         70
+                               international                       binary         2     0          1
+           curricular_units_1st_sem_credited numerical (count / discrete)        21     0         20
+           curricular_units_1st_sem_enrolled numerical (count / discrete)        23     0         26
+        curricular_units_1st_sem_evaluations numerical (count / discrete)        35     0         45
+           curricular_units_1st_sem_approved numerical (count / discrete)        23     0         26
+              curricular_units_1st_sem_grade       numerical (continuous)       683   0.0     18.875
+curricular_units_1st_sem_without_evaluations numerical (count / discrete)        11     0         12
+           curricular_units_2nd_sem_credited numerical (count / discrete)        19     0         19
+           curricular_units_2nd_sem_enrolled numerical (count / discrete)        22     0         23
+        curricular_units_2nd_sem_evaluations numerical (count / discrete)        30     0         33
+           curricular_units_2nd_sem_approved numerical (count / discrete)        20     0         20
+              curricular_units_2nd_sem_grade       numerical (continuous)       674   0.0  18.571429
+curricular_units_2nd_sem_without_evaluations numerical (count / discrete)        10     0         12
+                           unemployment_rate       numerical (continuous)        10   7.6       16.2
+                              inflation_rate       numerical (continuous)         9  -0.8        3.7
+                                         gdp       numerical (continuous)        10 -4.06       3.51
+                                      target         categorical (target)         3                  
+
+Q1 class counts:
+ target
+Graduate    1767
+Dropout     1137
+Enrolled     635 
+
+Q2 QUALITY CHECKS (non-zero rows)
+                                              check  count  share_of_rows                                                                      note
+                      1st sem: enrolled in 0 units    148         0.0418 no academic record for the semester (often students who left immediately)
+                      2nd sem: enrolled in 0 units    148         0.0418 no academic record for the semester (often students who left immediately)
+             enrolled in 0 units in BOTH semesters    148         0.0418                                                                          
+                             age at enrolment > 50     35         0.0099                                        rare but plausible mature students
+                   IQR outliers: application_order    431         0.1218                         outside 1.5 x IQR; kept (real values, not errors)
+        IQR outliers: previous_qualification_grade    135         0.0381                         outside 1.5 x IQR; kept (real values, not errors)
+                     IQR outliers: admission_grade     68         0.0192                         outside 1.5 x IQR; kept (real values, not errors)
+                   IQR outliers: age_at_enrollment    358         0.1012                         outside 1.5 x IQR; kept (real values, not errors)
+   IQR outliers: curricular_units_1st_sem_enrolled    342         0.0966                         outside 1.5 x IQR; kept (real values, not errors)
+IQR outliers: curricular_units_1st_sem_evaluations    131         0.0370                         outside 1.5 x IQR; kept (real values, not errors)
+   IQR outliers: curricular_units_1st_sem_approved    141         0.0398                         outside 1.5 x IQR; kept (real values, not errors)
+      IQR outliers: curricular_units_1st_sem_grade    592         0.1673                         outside 1.5 x IQR; kept (real values, not errors)
+   IQR outliers: curricular_units_2nd_sem_enrolled    300         0.0848                         outside 1.5 x IQR; kept (real values, not errors)
+IQR outliers: curricular_units_2nd_sem_evaluations     92         0.0260                         outside 1.5 x IQR; kept (real values, not errors)
+   IQR outliers: curricular_units_2nd_sem_approved     35         0.0099                         outside 1.5 x IQR; kept (real values, not errors)
+      IQR outliers: curricular_units_2nd_sem_grade    711         0.2009                         outside 1.5 x IQR; kept (real values, not errors) 
+
+Q3 NUMERIC FEATURES BY CLASS (sorted by how strongly they separate the classes)
+                              feature  mean_dropout  mean_enrolled  mean_graduate  kruskal_H  p_value
+   curricular_units_2nd_sem_approved         1.939          4.104          6.157   1497.805      0.0
+   curricular_units_1st_sem_approved         2.566          4.362          6.198   1218.331      0.0
+      curricular_units_2nd_sem_grade         5.840         11.146         12.675   1109.112      0.0
+      curricular_units_1st_sem_grade         7.211         11.137         12.634    887.518      0.0
+                   age_at_enrollment        26.067         22.397         21.743    314.347      0.0
+   curricular_units_2nd_sem_enrolled         5.790          5.984          6.595    207.090      0.0
+   curricular_units_1st_sem_enrolled         5.835          6.019          6.631    182.228      0.0
+curricular_units_2nd_sem_evaluations         7.164          9.419          8.104    140.388      0.0
+curricular_units_1st_sem_evaluations         7.754          9.450          8.221    117.870      0.0
+                     admission_grade       124.814        125.493        128.701     61.322      0.0
+                   application_order         1.566          1.580          1.883     53.912      0.0
+        previous_qualification_grade       131.039        131.617        134.127     50.024      0.0 
+
+Q4 share with 0 approved units, 1st semester: {'Dropout': 0.405, 'Enrolled': 0.09, 'Graduate': 0.037}
+Q4 share with 0 approved units, 2nd semester: {'Dropout': 0.517, 'Enrolled': 0.083, 'Graduate': 0.036}
+
+Q5/Q6 CHI-SQUARE (0/1 columns vs target)
+                   variable     chi2  dof  p_value  cramers_v
+   tuition_fees_up_to_date 661.0013    2   0.0000     0.4322
+        scholarship_holder 321.3992    2   0.0000     0.3014
+                    debtor 226.1202    2   0.0000     0.2528
+                    gender 184.1641    2   0.0000     0.2281
+                 displaced  48.7195    2   0.0000     0.1173
+daytime_evening_attendance  25.3858    2   0.0000     0.0847
+             international   2.8762    2   0.2374     0.0285
+ educational_special_needs   0.4807    2   0.7864     0.0117 
+
+Dropout share by course (top/bottom):
+ course
+Biofuel Production Tech.    0.700
+Equinculture                0.557
+Management (evening)        0.521
+Communication Design        0.224
+Social Service              0.189
+Nursing                     0.148 
+
+Q7 PAIRS WITH |r| >= 0.7
+                            feature_a                            feature_b  pearson_r
+   curricular_units_1st_sem_credited    curricular_units_2nd_sem_credited      0.948
+   curricular_units_1st_sem_enrolled    curricular_units_2nd_sem_enrolled      0.943
+   curricular_units_1st_sem_approved    curricular_units_2nd_sem_approved      0.907
+      curricular_units_1st_sem_grade       curricular_units_2nd_sem_grade      0.839
+curricular_units_1st_sem_evaluations curricular_units_2nd_sem_evaluations      0.776
+   curricular_units_1st_sem_credited    curricular_units_1st_sem_enrolled      0.772
+   curricular_units_1st_sem_enrolled    curricular_units_1st_sem_approved      0.768
+   curricular_units_2nd_sem_approved       curricular_units_2nd_sem_grade      0.764
+   curricular_units_1st_sem_enrolled    curricular_units_2nd_sem_credited      0.754
+   curricular_units_1st_sem_approved    curricular_units_2nd_sem_enrolled      0.736
+   curricular_units_2nd_sem_enrolled    curricular_units_2nd_sem_approved      0.705
+   curricular_units_1st_sem_approved       curricular_units_1st_sem_grade      0.701 
+
+Q8 TOP CORRELATIONS WITH DROPOUT
+ curricular_units_2nd_sem_grade      -0.574
+curricular_units_2nd_sem_approved   -0.567
+curricular_units_1st_sem_grade      -0.482
+curricular_units_1st_sem_approved   -0.475
+tuition_fees_up_to_date             -0.430
+age_at_enrollment                    0.255
+debtor                               0.240
+scholarship_holder                  -0.240 
+
+saved to ./outputs/eda

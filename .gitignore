@@ -1,0 +1,10 @@
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+# editor / OS
+.vscode/
+.DS_Store
+# trained model files can be large - regenerate them by running the script
+outputs/models/

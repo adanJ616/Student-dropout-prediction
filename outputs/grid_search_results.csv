@@ -1,0 +1,64 @@
+feature_set,model,params,mean_test_score,std_test_score,rank_test_score
+Enrolment-time features only,Logistic Regression,{'clf__C': 0.01},0.5598053239561848,0.017366322391816354,4
+Enrolment-time features only,Logistic Regression,{'clf__C': 0.1},0.57379203345307,0.022014737132187337,1
+Enrolment-time features only,Logistic Regression,{'clf__C': 1},0.5679444358089945,0.01854221480669706,3
+Enrolment-time features only,Logistic Regression,{'clf__C': 10},0.5693426965961279,0.017142676979030165,2
+Enrolment-time features only,Random Forest,"{'clf__max_depth': 8, 'clf__min_samples_leaf': 1}",0.5726757522534619,0.01578891492804492,4
+Enrolment-time features only,Random Forest,"{'clf__max_depth': 8, 'clf__min_samples_leaf': 3}",0.5714417035658905,0.013040759369377661,6
+Enrolment-time features only,Random Forest,"{'clf__max_depth': 8, 'clf__min_samples_leaf': 5}",0.5692067739622021,0.015030315686365429,7
+Enrolment-time features only,Random Forest,"{'clf__max_depth': 16, 'clf__min_samples_leaf': 1}",0.564715692506936,0.02792554176507553,8
+Enrolment-time features only,Random Forest,"{'clf__max_depth': 16, 'clf__min_samples_leaf': 3}",0.583818552621533,0.01932899696928295,2
+Enrolment-time features only,Random Forest,"{'clf__max_depth': 16, 'clf__min_samples_leaf': 5}",0.5881861909498154,0.01740917376902833,1
+Enrolment-time features only,Random Forest,"{'clf__max_depth': None, 'clf__min_samples_leaf': 1}",0.5321102826254789,0.02098587136302865,9
+Enrolment-time features only,Random Forest,"{'clf__max_depth': None, 'clf__min_samples_leaf': 3}",0.5724678048678281,0.023294986306149897,5
+Enrolment-time features only,Random Forest,"{'clf__max_depth': None, 'clf__min_samples_leaf': 5}",0.578209951273864,0.015007866507967399,3
+Enrolment-time features only,Gradient Boosting,"{'clf__learning_rate': 0.03, 'clf__max_depth': 3, 'clf__max_iter': 150}",0.5835767951202684,0.01953314539170736,3
+Enrolment-time features only,Gradient Boosting,"{'clf__learning_rate': 0.03, 'clf__max_depth': 3, 'clf__max_iter': 300}",0.5881906885531857,0.022505297139853282,1
+Enrolment-time features only,Gradient Boosting,"{'clf__learning_rate': 0.03, 'clf__max_depth': 6, 'clf__max_iter': 150}",0.5801219423517048,0.013673463495862506,4
+Enrolment-time features only,Gradient Boosting,"{'clf__learning_rate': 0.03, 'clf__max_depth': 6, 'clf__max_iter': 300}",0.5757078307339728,0.011376511674152344,5
+Enrolment-time features only,Gradient Boosting,"{'clf__learning_rate': 0.1, 'clf__max_depth': 3, 'clf__max_iter': 150}",0.5837939260609364,0.018233028981668162,2
+Enrolment-time features only,Gradient Boosting,"{'clf__learning_rate': 0.1, 'clf__max_depth': 3, 'clf__max_iter': 300}",0.5727551777069216,0.015730033946231993,6
+Enrolment-time features only,Gradient Boosting,"{'clf__learning_rate': 0.1, 'clf__max_depth': 6, 'clf__max_iter': 150}",0.5645716969490732,0.016962573690574512,7
+Enrolment-time features only,Gradient Boosting,"{'clf__learning_rate': 0.1, 'clf__max_depth': 6, 'clf__max_iter': 300}",0.5560130476354218,0.015126217577236003,8
+Full (adds semester 1 + 2 results),Logistic Regression,{'clf__C': 0.01},0.7056381782114366,0.020464457546181414,4
+Full (adds semester 1 + 2 results),Logistic Regression,{'clf__C': 0.1},0.7166083317083274,0.016676638892340046,1
+Full (adds semester 1 + 2 results),Logistic Regression,{'clf__C': 1},0.7084798589528695,0.016516446441013174,3
+Full (adds semester 1 + 2 results),Logistic Regression,{'clf__C': 10},0.7085288491006847,0.020154757765635366,2
+Full (adds semester 1 + 2 results),Random Forest,"{'clf__max_depth': 8, 'clf__min_samples_leaf': 1}",0.7063698205858369,0.02397828960544978,6
+Full (adds semester 1 + 2 results),Random Forest,"{'clf__max_depth': 8, 'clf__min_samples_leaf': 3}",0.7029497047559559,0.021569309962356134,7
+Full (adds semester 1 + 2 results),Random Forest,"{'clf__max_depth': 8, 'clf__min_samples_leaf': 5}",0.7011189763809348,0.02206696224629956,8
+Full (adds semester 1 + 2 results),Random Forest,"{'clf__max_depth': 16, 'clf__min_samples_leaf': 1}",0.7117302927751804,0.02139082756881517,5
+Full (adds semester 1 + 2 results),Random Forest,"{'clf__max_depth': 16, 'clf__min_samples_leaf': 3}",0.7191043730665619,0.021876624638692818,1
+Full (adds semester 1 + 2 results),Random Forest,"{'clf__max_depth': 16, 'clf__min_samples_leaf': 5}",0.7179324786607396,0.02356335391726962,2
+Full (adds semester 1 + 2 results),Random Forest,"{'clf__max_depth': None, 'clf__min_samples_leaf': 1}",0.685953073985608,0.017361632749112094,9
+Full (adds semester 1 + 2 results),Random Forest,"{'clf__max_depth': None, 'clf__min_samples_leaf': 3}",0.7142422901379152,0.015480254138640865,3
+Full (adds semester 1 + 2 results),Random Forest,"{'clf__max_depth': None, 'clf__min_samples_leaf': 5}",0.7127597363721294,0.022149526826901886,4
+Full (adds semester 1 + 2 results),Gradient Boosting,"{'clf__learning_rate': 0.03, 'clf__max_depth': 3, 'clf__max_iter': 150}",0.7236631316302984,0.01685645576243995,5
+Full (adds semester 1 + 2 results),Gradient Boosting,"{'clf__learning_rate': 0.03, 'clf__max_depth': 3, 'clf__max_iter': 300}",0.7260414015905737,0.018079825529386258,4
+Full (adds semester 1 + 2 results),Gradient Boosting,"{'clf__learning_rate': 0.03, 'clf__max_depth': 6, 'clf__max_iter': 150}",0.7312337654372172,0.013216855324525559,1
+Full (adds semester 1 + 2 results),Gradient Boosting,"{'clf__learning_rate': 0.03, 'clf__max_depth': 6, 'clf__max_iter': 300}",0.7230556599072296,0.017881859891752505,6
+Full (adds semester 1 + 2 results),Gradient Boosting,"{'clf__learning_rate': 0.1, 'clf__max_depth': 3, 'clf__max_iter': 150}",0.7303262472885105,0.01383682630792561,2
+Full (adds semester 1 + 2 results),Gradient Boosting,"{'clf__learning_rate': 0.1, 'clf__max_depth': 3, 'clf__max_iter': 300}",0.7265294491137422,0.01951827575206518,3
+Full (adds semester 1 + 2 results),Gradient Boosting,"{'clf__learning_rate': 0.1, 'clf__max_depth': 6, 'clf__max_iter': 150}",0.7207897697078611,0.018522522253114595,7
+Full (adds semester 1 + 2 results),Gradient Boosting,"{'clf__learning_rate': 0.1, 'clf__max_depth': 6, 'clf__max_iter': 300}",0.7167167529646293,0.013891355529562084,8
+Full + engineered features,Logistic Regression,{'clf__C': 0.01},0.7072865941569465,0.014819261134632064,4
+Full + engineered features,Logistic Regression,{'clf__C': 0.1},0.7163333889023719,0.015238665982312357,1
+Full + engineered features,Logistic Regression,{'clf__C': 1},0.7128588412746629,0.013773258664140723,2
+Full + engineered features,Logistic Regression,{'clf__C': 10},0.7078596896873898,0.015805746003764956,3
+Full + engineered features,Random Forest,"{'clf__max_depth': 8, 'clf__min_samples_leaf': 1}",0.7167554204665393,0.02266873317968994,5
+Full + engineered features,Random Forest,"{'clf__max_depth': 8, 'clf__min_samples_leaf': 3}",0.7113340422112515,0.0203752208404901,7
+Full + engineered features,Random Forest,"{'clf__max_depth': 8, 'clf__min_samples_leaf': 5}",0.7078079025904419,0.020799215469336104,8
+Full + engineered features,Random Forest,"{'clf__max_depth': 16, 'clf__min_samples_leaf': 1}",0.7148872719415446,0.020148137273550863,6
+Full + engineered features,Random Forest,"{'clf__max_depth': 16, 'clf__min_samples_leaf': 3}",0.7215010584592948,0.019184747730411518,3
+Full + engineered features,Random Forest,"{'clf__max_depth': 16, 'clf__min_samples_leaf': 5}",0.7232145436733954,0.01703754948906757,2
+Full + engineered features,Random Forest,"{'clf__max_depth': None, 'clf__min_samples_leaf': 1}",0.6941595080097936,0.01524283322286552,9
+Full + engineered features,Random Forest,"{'clf__max_depth': None, 'clf__min_samples_leaf': 3}",0.7213670183681529,0.020162827193603017,4
+Full + engineered features,Random Forest,"{'clf__max_depth': None, 'clf__min_samples_leaf': 5}",0.724147182549679,0.019710561721590292,1
+Full + engineered features,Gradient Boosting,"{'clf__learning_rate': 0.03, 'clf__max_depth': 3, 'clf__max_iter': 150}",0.7297819239506317,0.018713784655151628,4
+Full + engineered features,Gradient Boosting,"{'clf__learning_rate': 0.03, 'clf__max_depth': 3, 'clf__max_iter': 300}",0.7323502876532807,0.019304288292041186,2
+Full + engineered features,Gradient Boosting,"{'clf__learning_rate': 0.03, 'clf__max_depth': 6, 'clf__max_iter': 150}",0.7346551596329494,0.0169389296053584,1
+Full + engineered features,Gradient Boosting,"{'clf__learning_rate': 0.03, 'clf__max_depth': 6, 'clf__max_iter': 300}",0.7307237351990801,0.009374182301204816,3
+Full + engineered features,Gradient Boosting,"{'clf__learning_rate': 0.1, 'clf__max_depth': 3, 'clf__max_iter': 150}",0.728441177307893,0.016492342727683712,5
+Full + engineered features,Gradient Boosting,"{'clf__learning_rate': 0.1, 'clf__max_depth': 3, 'clf__max_iter': 300}",0.7215080276853635,0.017071928508957442,7
+Full + engineered features,Gradient Boosting,"{'clf__learning_rate': 0.1, 'clf__max_depth': 6, 'clf__max_iter': 150}",0.7233308107758707,0.0214082543035092,6
+Full + engineered features,Gradient Boosting,"{'clf__learning_rate': 0.1, 'clf__max_depth': 6, 'clf__max_iter': 300}",0.7179967298272214,0.01462103310002742,8
